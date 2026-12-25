@@ -271,7 +271,7 @@ defined in the [`requirements.txt`](requirements.txt).
 
 Alternatively, you can run `pytest` on the tests from within the installed
 `spacy` package. Don't forget to also install the test utilities via spaCy's
-[`requirements.txt`](requirements.txt):
+[`requirements.txt`] (requirements.txt):
 
 ```bash
 pip install -r requirements.txt
